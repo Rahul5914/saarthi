@@ -2,7 +2,7 @@ name: ARM64 benchmark (2 cores, 2 GB)
 on:
   push:
     branches: [main]
-    paths-ignore: ['results/**', 'README.md']
+    paths-ignore: ['results/**', 'README.md', '**.mp4', '.gitignore']
   workflow_dispatch:
 permissions:
   contents: write

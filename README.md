@@ -14,6 +14,10 @@ huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF, file qwen2.5-0.5b-instruct-q4_k_
 
     taskset -c 0,1 python3 model_path.py qwen2.5-0.5b-instruct-q4_k_m.gguf   # -> model_results.json
 
+## Demo video
+
+`SAARTHI_Round2_video.mp4` in this repository: a 2.5 minute walkthrough with the real-time demo recording from the ARM64 run.
+
 ## Demo on a Raspberry Pi or any ARM64 machine
 
     git clone https://github.com/Rahul5914/saarthi && cd saarthi
