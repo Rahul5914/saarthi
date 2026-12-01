@@ -5,3 +5,4 @@ __pycache__/
 /results.json
 /ids_results.json
 /model_results.json
+*.mp4
