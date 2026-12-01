@@ -17,6 +17,7 @@ def model_args(tool, arg, win):
     return a
 
 def ask(s, m, q):
+    print(f"\n{B}You:{X} {q}", flush=True)
     t0 = time.perf_counter(); o = s.ask(q)
     if o['path'] == 'model' and m is not None:
         r = m.call(q)
@@ -32,7 +33,6 @@ def ask(s, m, q):
         a = o['args']; o['call'] = f"{o['tool']} {a.get('signal') or a.get('event') or '-'}"
     ms = (time.perf_counter() - t0) * 1000
     col = G if o['path'] == 'fast' else C if o['path'] == 'model' else R
-    print(f"\n{B}You:{X} {q}")
     print(f"  {col}[{o['path']}]{X} {D}tool call:{X} {o.get('call', '-')}   {D}time:{X} {B}{ms:.0f} ms{X}")
     print(f"  {B}SAARTHI:{X} {o['text']}")
     return ms
@@ -52,7 +52,14 @@ if __name__ == '__main__':
     ap = argparse.ArgumentParser(); ap.add_argument('--model'); ap.add_argument('-i', action='store_true'); ap.add_argument('--pause', type=float, default=0)
     args = ap.parse_args()
     cpus = sorted(os.sched_getaffinity(0))
-    print(f"{B}SAARTHI on-device vehicle assistant{X}  {D}{platform.machine()}, CPUs in use: {cpus}, no network needed{X}")
+    try: cpu = [l.split(':')[1].strip() for l in os.popen('lscpu').read().splitlines() if l.startswith('Model name')][0]
+    except Exception: cpu = '?'
+    try:
+        cg = open('/proc/self/cgroup').read().strip().split('::')[-1]; lim = open(f'/sys/fs/cgroup{cg}/memory.max').read().strip()
+        lim = 'none' if lim == 'max' else f'{int(lim) // 2**20} MB'
+    except Exception: lim = 'unknown'
+    print(f"{B}SAARTHI on-device vehicle assistant{X}")
+    print(f"{D}Machine: {platform.machine()} ({cpu})   CPU cores allowed: {cpus}   Memory limit (cgroup): {lim}{X}")
     s = Saarthi(); m = None
     n = s.engine.con.execute("SELECT count(*) FROM raw").fetchone()[0]
     print(f"{D}History loaded: {n:,} rows at 10 Hz, 6 weeks. Router ready.{X}")

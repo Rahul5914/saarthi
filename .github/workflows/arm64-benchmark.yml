@@ -33,7 +33,8 @@ jobs:
           $L $PY evaluate.py | tee results/arm64/evaluate.txt
           $L $PY can_ids.py | tee results/arm64/can_ids.txt
           $L $PY model_path.py model.gguf | tee results/arm64/model_path.txt
-          $L $PY demo.py --model model.gguf | sed 's/\x1b\[[0-9;]*m//g' | tee results/arm64/demo.txt
+          $PY tools/record.py results/arm64/demo.cast $L $PY -u demo.py --model model.gguf --pause 4
+          $PY -c "import json,re;print(re.sub(r'\x1b\[[0-9;]*m','',''.join(json.loads(l)[2] for l in open('results/arm64/demo.cast').read().splitlines()[1:])).replace('\r',''))" > results/arm64/demo.txt
           cp results.json ids_results.json model_results.json results/arm64/
       - name: Save results to the repository
         if: always()
