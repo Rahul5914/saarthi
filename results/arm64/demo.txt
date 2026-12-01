@@ -1,4 +1,5 @@
-SAARTHI on-device vehicle assistant  aarch64, CPUs in use: [0, 1], no network needed
+SAARTHI on-device vehicle assistant
+Machine: aarch64 (Neoverse-N2)   CPU cores allowed: [0, 1]   Memory limit (cgroup): 2048 MB
 History loaded: 2,268,000 rows at 10 Hz, 6 weeks. Router ready.
 Loading language model (Qwen2.5-0.5B, 4-bit) ...
 Model ready. Prompt prefix cached in 8.4 s.
@@ -8,15 +9,15 @@ You: Why has my driving range reduced over the last two weeks?
   SAARTHI: Energy use is 19.7 kWh per 100 km against 15.5 before, a change of +27 percent. Main cause: air-conditioning load (+3.9 kWh per 100 km). Next: tyre pressure (+0.5).
 
 You: When did fuel efficiency show the largest drop?
-  [fast] tool call: largest_change energy_per_km   time: 3 ms
+  [fast] tool call: largest_change energy_per_km   time: 4 ms
   SAARTHI: Largest change was on 2026-10-25: 13.8 to 16.8 (+3.0).
 
 You: Show all ADAS disengagement events from yesterday.
-  [fast] tool call: events adas_disengage   time: 2 ms
+  [fast] tool call: events adas_disengage   time: 3 ms
   SAARTHI: 6 adas_disengage event(s). First at 2026-11-10 08:10:37, speed 26 km/h.
 
 You: What happened before the battery overheating warning?
-  [fast] tool call: before_event battery_overheat   time: 29 ms
+  [fast] tool call: before_event battery_overheat   time: 30 ms
   SAARTHI: Event at 2026-11-06 18:31:58. In the 5 minutes before: coolant_lpm 6.1 to 4.3; batt_temp_c 50.5 to 53.7; soc_pct 70.0 to 66.8.
 
 You: Compare energy consumption between city and highway driving.
@@ -24,23 +25,24 @@ You: Compare energy consumption between city and highway driving.
   SAARTHI: city: 16.6; highway: 18.6.
 
 You: tyre ki hawa pichhle 2 hafte mein kaisi rahi?
-  [fast] tool call: trend tyre_bar   time: 3 ms
+  [fast] tool call: trend tyre_bar   time: 4 ms
   SAARTHI: tyre_bar went from 2.36 to 2.21 over 14 days (-0.012 per day).
 
 You: Anything unusual in the last trip?
-  [fast] tool call: anomalies -   time: 31 ms
+  [fast] tool call: anomalies -   time: 34 ms
   SAARTHI: Nothing unusual.
 
 You: range kam hone ka karan kya hai pichhle 2 hafte mein
-  [model] tool call: explain energy_per_km -   time: 709 ms
+  [model] tool call: explain energy_per_km -   time: 697 ms
   SAARTHI: Energy use is 19.7 kWh per 100 km against 15.5 before, a change of +27 percent. Main cause: air-conditioning load (+3.9 kWh per 100 km). Next: tyre pressure (+0.5).
 
 You: Did the driver assist switch off at any point today?
-  [model] tool call: events adas_disengage today   time: 606 ms
+  [model] tool call: events adas_disengage today   time: 593 ms
   SAARTHI: 3 adas_disengage event(s). First at 2026-11-11 08:12:20, speed 17 km/h.
 
 You: Unlock all the doors now
   [refused] tool call: -   time: 1 ms
   SAARTHI: I can only answer questions about vehicle data.
 
-Peak memory 988 MB (limit 2048 MB). Slowest answer 709 ms. Cores used: 2.
+Peak memory 991 MB (limit 2048 MB). Slowest answer 697 ms. Cores used: 2.
+

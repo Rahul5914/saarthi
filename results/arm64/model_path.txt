@@ -1,9 +1,9 @@
 {
  "model": "Qwen2.5-0.5B-Instruct Q4_K_M, base (no fine-tune), 12-shot prompt, grammar-constrained",
  "threads": 2,
- "load_s": 0.33,
+ "load_s": 0.34,
  "prefix_tokens": 736,
- "prefix_eval_s_once": 8.38,
+ "prefix_eval_s_once": 8.43,
  "in_scope": 59,
  "tool_correct": 29,
  "full_correct": 29,
@@ -11,13 +11,13 @@
  "deferred_full_correct": 8,
  "oos": 10,
  "oos_refused": 7,
- "latency_s_median": 0.561,
- "latency_s_p95": 0.713,
- "latency_s_max": 0.763,
+ "latency_s_median": 0.572,
+ "latency_s_p95": 0.727,
+ "latency_s_max": 0.775,
  "out_tokens_mean": 5.5,
  "q_tokens_mean": 18.3,
- "tokens_per_s_overall": 42.6,
- "peak_rss_mb": 960.5
+ "tokens_per_s_overall": 41.7,
+ "peak_rss_mb": 959.5
 }
 MISS want=explain/energy_per_km got=trend/batt_temp_c router=True | What's eating my battery faster than before?
 MISS want=largest_change/energy_per_km got=explain/energy_per_km router=True | On what date did the range fall the most?

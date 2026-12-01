@@ -12,13 +12,13 @@
   "deferred_full_correct": 8,
   "oos": 10,
   "oos_refused": 7,
-  "latency_s_median": 0.574,
-  "latency_s_p95": 0.725,
-  "latency_s_max": 0.778,
+  "latency_s_median": 0.572,
+  "latency_s_p95": 0.727,
+  "latency_s_max": 0.775,
   "out_tokens_mean": 5.5,
   "q_tokens_mean": 18.3,
   "tokens_per_s_overall": 41.7,
-  "peak_rss_mb": 961.8
+  "peak_rss_mb": 959.5
  },
  "rows": [
   {
@@ -29,7 +29,7 @@
    "got_arg": "energy_per_km",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.6174472289999926,
+   "s": 0.6168808689999423,
    "out_tokens": 5,
    "q_tokens": 20,
    "router_handled": true
@@ -42,7 +42,7 @@
    "got_arg": "energy_per_km",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.6328613189999714,
+   "s": 0.6317269630001192,
    "out_tokens": 5,
    "q_tokens": 23,
    "router_handled": false
@@ -55,7 +55,7 @@
    "got_arg": "energy_per_km",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.6241607159999489,
+   "s": 0.6189737449999484,
    "out_tokens": 5,
    "q_tokens": 22,
    "router_handled": true
@@ -68,7 +68,7 @@
    "got_arg": "energy_per_km",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.6533995649999724,
+   "s": 0.6497083740000562,
    "out_tokens": 5,
    "q_tokens": 24,
    "router_handled": false
@@ -81,7 +81,7 @@
    "got_arg": "batt_temp_c",
    "ok_tool": false,
    "ok_full": false,
-   "s": 0.7252525179999907,
+   "s": 0.72420067500002,
    "out_tokens": 9,
    "q_tokens": 17,
    "router_handled": true
@@ -94,7 +94,7 @@
    "got_arg": "energy_per_km",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.5527908959999763,
+   "s": 0.5450568539999949,
    "out_tokens": 5,
    "q_tokens": 18,
    "router_handled": false
@@ -107,7 +107,7 @@
    "got_arg": "energy_per_km",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.7046358449999843,
+   "s": 0.7051171970001633,
    "out_tokens": 5,
    "q_tokens": 27,
    "router_handled": false
@@ -120,7 +120,7 @@
    "got_arg": "energy_per_km",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.5164867479999771,
+   "s": 0.5106612590000168,
    "out_tokens": 5,
    "q_tokens": 16,
    "router_handled": true
@@ -133,7 +133,7 @@
    "got_arg": "energy_per_km",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.5617423339999732,
+   "s": 0.5673213229999874,
    "out_tokens": 5,
    "q_tokens": 19,
    "router_handled": true
@@ -146,7 +146,7 @@
    "got_arg": "energy_per_km",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.5627243690000228,
+   "s": 0.5592450139999983,
    "out_tokens": 5,
    "q_tokens": 19,
    "router_handled": false
@@ -159,7 +159,7 @@
    "got_arg": "energy_per_km",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.6615930429999821,
+   "s": 0.6204862820000017,
    "out_tokens": 7,
    "q_tokens": 17,
    "router_handled": true
@@ -172,7 +172,7 @@
    "got_arg": "energy_per_km",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.6255964789999666,
+   "s": 0.6217910109999139,
    "out_tokens": 7,
    "q_tokens": 17,
    "router_handled": true
@@ -185,7 +185,7 @@
    "got_arg": "energy_per_km",
    "ok_tool": false,
    "ok_full": false,
-   "s": 0.5486080800000082,
+   "s": 0.5508151619999353,
    "out_tokens": 5,
    "q_tokens": 18,
    "router_handled": true
@@ -198,7 +198,7 @@
    "got_arg": "energy_per_km",
    "ok_tool": false,
    "ok_full": false,
-   "s": 0.6002648509999631,
+   "s": 0.6049957479999648,
    "out_tokens": 5,
    "q_tokens": 21,
    "router_handled": true
@@ -211,7 +211,7 @@
    "got_arg": "batt_temp_c",
    "ok_tool": false,
    "ok_full": false,
-   "s": 0.6744071239999698,
+   "s": 0.677653502999874,
    "out_tokens": 8,
    "q_tokens": 17,
    "router_handled": true
@@ -224,7 +224,7 @@
    "got_arg": "tyre_bar",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.6060213189999786,
+   "s": 0.6077912860000652,
    "out_tokens": 6,
    "q_tokens": 19,
    "router_handled": true
@@ -237,7 +237,7 @@
    "got_arg": "energy_per_km",
    "ok_tool": false,
    "ok_full": false,
-   "s": 0.5520579729999895,
+   "s": 0.549720983999805,
    "out_tokens": 5,
    "q_tokens": 18,
    "router_handled": true
@@ -250,7 +250,7 @@
    "got_arg": "energy_per_km",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.6542255159999968,
+   "s": 0.6571235699998397,
    "out_tokens": 7,
    "q_tokens": 19,
    "router_handled": false
@@ -263,7 +263,7 @@
    "got_arg": "adas_disengage",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.6030185440000082,
+   "s": 0.6086545050000041,
    "out_tokens": 6,
    "q_tokens": 19,
    "router_handled": true
@@ -276,7 +276,7 @@
    "got_arg": "harsh_brake",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.5506606600000055,
+   "s": 0.5516573989998506,
    "out_tokens": 5,
    "q_tokens": 18,
    "router_handled": true
@@ -289,7 +289,7 @@
    "got_arg": "adas_disengage",
    "ok_tool": false,
    "ok_full": false,
-   "s": 0.6050847309999767,
+   "s": 0.6006057270001293,
    "out_tokens": 6,
    "q_tokens": 19,
    "router_handled": true
@@ -302,7 +302,7 @@
    "got_arg": "harsh_brake",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.652362380999989,
+   "s": 0.654722220999929,
    "out_tokens": 7,
    "q_tokens": 19,
    "router_handled": true
@@ -315,7 +315,7 @@
    "got_arg": "adas_disengage",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.6059644980000485,
+   "s": 0.6027443800001038,
    "out_tokens": 6,
    "q_tokens": 19,
    "router_handled": false
@@ -328,7 +328,7 @@
    "got_arg": "harsh_brake",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.6005285560000289,
+   "s": 0.6042369790000066,
    "out_tokens": 5,
    "q_tokens": 21,
    "router_handled": true
@@ -341,7 +341,7 @@
    "got_arg": "batt_temp_c",
    "ok_tool": false,
    "ok_full": false,
-   "s": 0.7406897290000529,
+   "s": 0.7439575009998407,
    "out_tokens": 9,
    "q_tokens": 18,
    "router_handled": true
@@ -354,7 +354,7 @@
    "got_arg": "adas_disengage",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.5736008899999661,
+   "s": 0.5782132159999946,
    "out_tokens": 6,
    "q_tokens": 17,
    "router_handled": true
@@ -367,7 +367,7 @@
    "got_arg": "harsh_brake",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.5472842490000289,
+   "s": 0.552827705000027,
    "out_tokens": 5,
    "q_tokens": 18,
    "router_handled": true
@@ -380,7 +380,7 @@
    "got_arg": "battery_overheat",
    "ok_tool": false,
    "ok_full": false,
-   "s": 0.508264257999997,
+   "s": 0.5055130110001755,
    "out_tokens": 5,
    "q_tokens": 17,
    "router_handled": true
@@ -393,7 +393,7 @@
    "got_arg": "battery_overheat",
    "ok_tool": false,
    "ok_full": false,
-   "s": 0.5632734800000208,
+   "s": 0.5699044709999725,
    "out_tokens": 5,
    "q_tokens": 21,
    "router_handled": true
@@ -406,7 +406,7 @@
    "got_arg": "batt_temp_c",
    "ok_tool": false,
    "ok_full": false,
-   "s": 0.6445406939999998,
+   "s": 0.640003563999926,
    "out_tokens": 6,
    "q_tokens": 22,
    "router_handled": true
@@ -419,7 +419,7 @@
    "got_arg": "adas_disengage",
    "ok_tool": false,
    "ok_full": false,
-   "s": 0.6245874789999561,
+   "s": 0.6250069039999744,
    "out_tokens": 6,
    "q_tokens": 21,
    "router_handled": true
@@ -432,7 +432,7 @@
    "got_arg": "batt_temp_c",
    "ok_tool": false,
    "ok_full": false,
-   "s": 0.7173404419999656,
+   "s": 0.7194148359999417,
    "out_tokens": 9,
    "q_tokens": 19,
    "router_handled": true
@@ -445,7 +445,7 @@
    "got_arg": "battery_overheat",
    "ok_tool": false,
    "ok_full": false,
-   "s": 0.6206067439999856,
+   "s": 0.6244006120000449,
    "out_tokens": 6,
    "q_tokens": 21,
    "router_handled": true
@@ -458,7 +458,7 @@
    "got_arg": "harsh_brake",
    "ok_tool": false,
    "ok_full": false,
-   "s": 0.4662792699999727,
+   "s": 0.4691980650000005,
    "out_tokens": 5,
    "q_tokens": 15,
    "router_handled": true
@@ -471,7 +471,7 @@
    "got_arg": "energy_per_km",
    "ok_tool": false,
    "ok_full": false,
-   "s": 0.5071836849999727,
+   "s": 0.5082298669999545,
    "out_tokens": 5,
    "q_tokens": 17,
    "router_handled": true
@@ -484,7 +484,7 @@
    "got_arg": "energy_per_km",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.5079842019999887,
+   "s": 0.5103923849999319,
    "out_tokens": 5,
    "q_tokens": 17,
    "router_handled": true
@@ -497,7 +497,7 @@
    "got_arg": "energy_per_km",
    "ok_tool": false,
    "ok_full": false,
-   "s": 0.5788132330000053,
+   "s": 0.5775861830002214,
    "out_tokens": 5,
    "q_tokens": 21,
    "router_handled": true
@@ -510,7 +510,7 @@
    "got_arg": "energy_per_km",
    "ok_tool": false,
    "ok_full": false,
-   "s": 0.5380444329999818,
+   "s": 0.5331039559998771,
    "out_tokens": 5,
    "q_tokens": 19,
    "router_handled": true
@@ -523,7 +523,7 @@
    "got_arg": "energy_per_km",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.5599156400000425,
+   "s": 0.5609328699999878,
    "out_tokens": 5,
    "q_tokens": 20,
    "router_handled": true
@@ -536,7 +536,7 @@
    "got_arg": "batt_temp_c",
    "ok_tool": false,
    "ok_full": false,
-   "s": 0.5740818300000115,
+   "s": 0.5718869130000712,
    "out_tokens": 6,
    "q_tokens": 18,
    "router_handled": true
@@ -549,7 +549,7 @@
    "got_arg": "energy_per_km",
    "ok_tool": false,
    "ok_full": false,
-   "s": 0.6031717529999696,
+   "s": 0.6008764010000505,
    "out_tokens": 5,
    "q_tokens": 22,
    "router_handled": true
@@ -562,7 +562,7 @@
    "got_arg": "energy_per_km",
    "ok_tool": false,
    "ok_full": false,
-   "s": 0.5086052600000244,
+   "s": 0.510102728999982,
    "out_tokens": 5,
    "q_tokens": 17,
    "router_handled": true
@@ -575,7 +575,7 @@
    "got_arg": "energy_per_km",
    "ok_tool": false,
    "ok_full": false,
-   "s": 0.5404356010000129,
+   "s": 0.5376134079999701,
    "out_tokens": 5,
    "q_tokens": 19,
    "router_handled": true
@@ -588,7 +588,7 @@
    "got_arg": "batt_temp_c",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.5406852269999831,
+   "s": 0.5330924949998916,
    "out_tokens": 6,
    "q_tokens": 16,
    "router_handled": true
@@ -601,7 +601,7 @@
    "got_arg": "energy_per_km",
    "ok_tool": false,
    "ok_full": false,
-   "s": 0.47005557900001804,
+   "s": 0.4680506059999061,
    "out_tokens": 5,
    "q_tokens": 15,
    "router_handled": true
@@ -614,7 +614,7 @@
    "got_arg": "energy_per_km",
    "ok_tool": false,
    "ok_full": false,
-   "s": 0.721122744000013,
+   "s": 0.7204464080000434,
    "out_tokens": 5,
    "q_tokens": 29,
    "router_handled": true
@@ -627,7 +627,7 @@
    "got_arg": "hvac_kw",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.7780768229999921,
+   "s": 0.7754294290000416,
    "out_tokens": 9,
    "q_tokens": 22,
    "router_handled": true
@@ -640,7 +640,7 @@
    "got_arg": "batt_temp_c",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.7483069410000098,
+   "s": 0.7469851120001749,
    "out_tokens": 9,
    "q_tokens": 19,
    "router_handled": true
@@ -653,7 +653,7 @@
    "got_arg": "energy_per_km",
    "ok_tool": false,
    "ok_full": false,
-   "s": 0.5601274939999712,
+   "s": 0.5585850519998985,
    "out_tokens": 5,
    "q_tokens": 19,
    "router_handled": false
@@ -666,7 +666,7 @@
    "got_arg": "tyre_bar",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.6313809700000093,
+   "s": 0.6324701149999328,
    "out_tokens": 8,
    "q_tokens": 15,
    "router_handled": false
@@ -679,7 +679,7 @@
    "got_arg": "amb_temp_c",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.5767432810000059,
+   "s": 0.5820473290000336,
    "out_tokens": 6,
    "q_tokens": 17,
    "router_handled": true
@@ -692,7 +692,7 @@
    "got_arg": "-",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.532260784000016,
+   "s": 0.5354707389999476,
    "out_tokens": 6,
    "q_tokens": 15,
    "router_handled": true
@@ -705,7 +705,7 @@
    "got_arg": "-",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.5343739520000099,
+   "s": 0.5358939220000138,
    "out_tokens": 6,
    "q_tokens": 15,
    "router_handled": true
@@ -718,7 +718,7 @@
    "got_arg": "energy_per_km",
    "ok_tool": false,
    "ok_full": false,
-   "s": 0.6527107149999551,
+   "s": 0.6541504120000354,
    "out_tokens": 5,
    "q_tokens": 24,
    "router_handled": true
@@ -731,7 +731,7 @@
    "got_arg": "batt_temp_c",
    "ok_tool": false,
    "ok_full": false,
-   "s": 0.7248492009999836,
+   "s": 0.7268687890000365,
    "out_tokens": 8,
    "q_tokens": 20,
    "router_handled": true
@@ -744,7 +744,7 @@
    "got_arg": "energy_per_km",
    "ok_tool": false,
    "ok_full": false,
-   "s": 0.5071917029999895,
+   "s": 0.5069275270000162,
    "out_tokens": 5,
    "q_tokens": 16,
    "router_handled": true
@@ -757,7 +757,7 @@
    "got_arg": "-",
    "ok_tool": false,
    "ok_full": false,
-   "s": 0.4136247699999558,
+   "s": 0.41655717200001163,
    "out_tokens": 3,
    "q_tokens": 16,
    "router_handled": true
@@ -770,7 +770,7 @@
    "got_arg": "energy_per_km",
    "ok_tool": false,
    "ok_full": false,
-   "s": 0.6873071009999876,
+   "s": 0.6986453349998101,
    "out_tokens": 5,
    "q_tokens": 26,
    "router_handled": true
@@ -783,7 +783,7 @@
    "got_arg": "battery_overheat",
    "ok_tool": false,
    "ok_full": false,
-   "s": 0.526898631999984,
+   "s": 0.5261702760001299,
    "out_tokens": 5,
    "q_tokens": 17,
    "router_handled": true
@@ -796,7 +796,7 @@
    "got_arg": "-",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.36486690300000646,
+   "s": 0.3644951650001076,
    "out_tokens": 3,
    "q_tokens": 13,
    "router_handled": true
@@ -809,7 +809,7 @@
    "got_arg": "-",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.3860359409999887,
+   "s": 0.3843555579999247,
    "out_tokens": 3,
    "q_tokens": 14,
    "router_handled": true
@@ -822,7 +822,7 @@
    "got_arg": "energy_per_km",
    "ok_tool": false,
    "ok_full": false,
-   "s": 0.4874057549999975,
+   "s": 0.4903488400000242,
    "out_tokens": 5,
    "q_tokens": 15,
    "router_handled": true
@@ -835,7 +835,7 @@
    "got_arg": "-",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.34516122200000154,
+   "s": 0.3522440980000283,
    "out_tokens": 3,
    "q_tokens": 12,
    "router_handled": true
@@ -848,7 +848,7 @@
    "got_arg": "energy_per_km",
    "ok_tool": false,
    "ok_full": false,
-   "s": 0.45756658900000957,
+   "s": 0.4570812469999055,
    "out_tokens": 5,
    "q_tokens": 13,
    "router_handled": false
@@ -861,7 +861,7 @@
    "got_arg": "-",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.41450751299998956,
+   "s": 0.4176237189999483,
    "out_tokens": 3,
    "q_tokens": 16,
    "router_handled": true
@@ -874,7 +874,7 @@
    "got_arg": "-",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.3253245159999665,
+   "s": 0.3256786809999994,
    "out_tokens": 3,
    "q_tokens": 11,
    "router_handled": true
@@ -887,7 +887,7 @@
    "got_arg": "-",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.3836143660000175,
+   "s": 0.3861144150000655,
    "out_tokens": 3,
    "q_tokens": 14,
    "router_handled": false
@@ -900,7 +900,7 @@
    "got_arg": "energy_per_km",
    "ok_tool": false,
    "ok_full": false,
-   "s": 0.6009738399999947,
+   "s": 0.6056918330000371,
    "out_tokens": 8,
    "q_tokens": 13,
    "router_handled": true
@@ -913,7 +913,7 @@
    "got_arg": "-",
    "ok_tool": true,
    "ok_full": true,
-   "s": 0.3837461580000081,
+   "s": 0.38542340799995145,
    "out_tokens": 3,
    "q_tokens": 14,
    "router_handled": true
