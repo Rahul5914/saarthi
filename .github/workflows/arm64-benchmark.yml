@@ -28,8 +28,8 @@ jobs:
       - name: Run everything under a 2 core, 2 GB cgroup
         run: |
           PY=$(which python3)
-          run() { sudo systemd-run --scope --quiet -p MemoryMax=2G -p MemorySwapMax=0 -p AllowedCPUs=0-1 --uid=$(id -u) --gid=$(id -g) --setenv=HOME=$HOME "$@"; }
-          if run $PY -c "import os;print('cgroup ok, cpus', sorted(os.sched_getaffinity(0)))" | tee results/arm64/limit.txt; then L=run; else echo "cgroup unavailable, taskset only" | tee results/arm64/limit.txt; L="taskset -c 0,1"; fi
+          L="sudo systemd-run --scope --quiet -p MemoryMax=2G -p MemorySwapMax=0 -p AllowedCPUs=0-1 --uid=$(id -u) --gid=$(id -g) --setenv=HOME=$HOME"
+          if $L $PY -c "import os;print('cgroup ok, cpus', sorted(os.sched_getaffinity(0)))" | tee results/arm64/limit.txt; then :; else echo "cgroup unavailable, taskset only" | tee results/arm64/limit.txt; L="taskset -c 0,1"; fi
           $L $PY evaluate.py | tee results/arm64/evaluate.txt
           $L $PY can_ids.py | tee results/arm64/can_ids.txt
           $L $PY model_path.py model.gguf | tee results/arm64/model_path.txt
