@@ -11,16 +11,16 @@
   "oos_answered_by_tool": 0,
   "oos_refused": 8,
   "oos_to_model": 2,
-  "fast_ms_median": 3.3677055000396194,
-  "fast_ms_p95": 29.83297210000444,
-  "fast_ms_max": 30.18496299995377
+  "fast_ms_median": 3.0684670000056258,
+  "fast_ms_p95": 27.5339989000031,
+  "fast_ms_max": 31.085871999977144
  },
  "router_train_examples": 602,
- "boot_s": 0.2,
+ "boot_s": 0.19,
  "tool_latency_ms": {
   "explain (range, 14 d)": [
-   5.0,
-   5.1
+   4.8,
+   4.9
   ],
   "largest_change (efficiency, 6 wk)": [
    1.0,
@@ -31,20 +31,20 @@
    0.9
   ],
   "before_event (overheat, raw 10 Hz)": [
-   24.2,
-   29.0
+   21.9,
+   22.6
   ],
   "compare (city vs highway)": [
-   1.2,
-   1.8
+   1.1,
+   1.7
   ],
   "trend (battery temp, 30 d)": [
-   2.2,
-   2.3
+   2.1,
+   2.1
   ],
   "anomalies (7 d)": [
-   28.5,
-   31.2
+   25.4,
+   26.7
   ]
  },
  "explain_top_cause": {
@@ -125,7 +125,7 @@
    ]
   ]
  },
- "peak_rss_mb": 297.7
+ "peak_rss_mb": 305.9
 }
                                                                 q            want    got      conf
 1   My car is giving much less range these days, what's going on?         explain  model  0.451267
