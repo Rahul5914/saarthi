@@ -14,6 +14,13 @@ huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF, file qwen2.5-0.5b-instruct-q4_k_
 
     taskset -c 0,1 python3 model_path.py qwen2.5-0.5b-instruct-q4_k_m.gguf   # -> model_results.json
 
+## Demo on a Raspberry Pi or any ARM64 machine
+
+    git clone https://github.com/Rahul5914/saarthi && cd saarthi
+    ./setup_pi.sh        # one time: installs packages, downloads the model, builds the history
+    ./run_demo.sh        # scripted demo inside a 2-core, 2 GB limit
+    ./run_demo.sh -i     # same, then type your own questions
+
 Ask your own question: `python3 saarthi.py "tyre pressure ka trend batao"`
 
 Files
@@ -21,6 +28,7 @@ Files
 - saarthi.py      fast-path router, validator, seven tools, answer templates
 - evaluate.py     69 hand-written test questions and 10 fault scenarios
 - can_ids.py      CAN intrusion detector (DoS, fuzzing, spoofing)
+- demo.py         live demo: question, path taken, tool call, answer, time
 - model_path.py   base Qwen2.5-0.5B with a grammar-constrained tool call, 2 threads
 
 Results in this folder were measured on an x86 development machine pinned to 2 cores.
