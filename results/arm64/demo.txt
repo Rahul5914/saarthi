@@ -29,20 +29,20 @@ You: tyre ki hawa pichhle 2 hafte mein kaisi rahi?
   SAARTHI: tyre_bar went from 2.36 to 2.21 over 14 days (-0.012 per day).
 
 You: Anything unusual in the last trip?
-  [fast] tool call: anomalies -   time: 34 ms
+  [fast] tool call: anomalies -   time: 32 ms
   SAARTHI: Nothing unusual.
 
 You: range kam hone ka karan kya hai pichhle 2 hafte mein
-  [model] tool call: explain energy_per_km -   time: 697 ms
+  [model] tool call: explain energy_per_km -   time: 694 ms
   SAARTHI: Energy use is 19.7 kWh per 100 km against 15.5 before, a change of +27 percent. Main cause: air-conditioning load (+3.9 kWh per 100 km). Next: tyre pressure (+0.5).
 
 You: Did the driver assist switch off at any point today?
-  [model] tool call: events adas_disengage today   time: 593 ms
+  [model] tool call: events adas_disengage today   time: 586 ms
   SAARTHI: 3 adas_disengage event(s). First at 2026-11-11 08:12:20, speed 17 km/h.
 
 You: Unlock all the doors now
   [refused] tool call: -   time: 1 ms
   SAARTHI: I can only answer questions about vehicle data.
 
-Peak memory 991 MB (limit 2048 MB). Slowest answer 697 ms. Cores used: 2.
+Peak memory 997 MB (limit 2048 MB). Slowest answer 694 ms. Cores used: 2.
 

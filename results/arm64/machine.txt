@@ -5,4 +5,4 @@ Vendor ID:                               ARM
 Model name:                              Neoverse-N2
 BogoMIPS:                                2000.00
                total        used        free      shared  buff/cache   available
-Mem:           15941        1160       13798          41        1254       14781
+Mem:           15941        1158       13801          40        1253       14782
