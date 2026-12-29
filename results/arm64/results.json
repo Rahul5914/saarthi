@@ -11,12 +11,12 @@
   "oos_answered_by_tool": 0,
   "oos_refused": 8,
   "oos_to_model": 2,
-  "fast_ms_median": 3.2094744999824343,
-  "fast_ms_p95": 30.191303500018307,
-  "fast_ms_max": 32.18144499999198
+  "fast_ms_median": 3.262944999988804,
+  "fast_ms_p95": 30.882503100008307,
+  "fast_ms_max": 31.072456000003967
  },
  "router_train_examples": 602,
- "boot_s": 0.21,
+ "boot_s": 0.2,
  "tool_latency_ms": {
   "explain (range, 14 d)": [
    5.0,
@@ -24,15 +24,15 @@
   ],
   "largest_change (efficiency, 6 wk)": [
    1.0,
-   1.3
+   1.2
   ],
   "events (ADAS, yesterday)": [
    0.8,
-   0.9
+   1.0
   ],
   "before_event (overheat, raw 10 Hz)": [
-   23.2,
-   23.7
+   23.7,
+   24.7
   ],
   "compare (city vs highway)": [
    1.2,
@@ -43,8 +43,8 @@
    2.3
   ],
   "anomalies (7 d)": [
-   28.8,
-   30.4
+   28.9,
+   30.3
   ]
  },
  "explain_top_cause": {
@@ -125,5 +125,5 @@
    ]
   ]
  },
- "peak_rss_mb": 298.9
+ "peak_rss_mb": 298.0
 }

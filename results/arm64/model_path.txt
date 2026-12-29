@@ -3,7 +3,7 @@
  "threads": 2,
  "load_s": 0.35,
  "prefix_tokens": 736,
- "prefix_eval_s_once": 8.45,
+ "prefix_eval_s_once": 8.42,
  "in_scope": 59,
  "tool_correct": 29,
  "full_correct": 29,
@@ -11,13 +11,13 @@
  "deferred_full_correct": 8,
  "oos": 10,
  "oos_refused": 7,
- "latency_s_median": 0.573,
- "latency_s_p95": 0.728,
- "latency_s_max": 0.809,
+ "latency_s_median": 0.574,
+ "latency_s_p95": 0.723,
+ "latency_s_max": 0.784,
  "out_tokens_mean": 5.5,
  "q_tokens_mean": 18.3,
  "tokens_per_s_overall": 41.6,
- "peak_rss_mb": 961.1
+ "peak_rss_mb": 953.5
 }
 MISS want=explain/energy_per_km got=trend/batt_temp_c router=True | What's eating my battery faster than before?
 MISS want=largest_change/energy_per_km got=explain/energy_per_km router=True | On what date did the range fall the most?
